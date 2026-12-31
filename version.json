@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/Chiranth-Janardhan-moger/pebble-releases/releases/download/v1.1.0/Pebble-release.apk",
-  "sha256": "8248a9bcada14261689ee5805536815338ba6502f818e15cc85bf2b840e49d91",
+  "versionCode": 4,
+  "versionName": "1.1.1",
+  "apkUrl": "https://github.com/Chiranth-Janardhan-moger/pebble-releases/releases/download/v1.1.1/Pebble-release.apk",
+  "sha256": "04f9ba7a7fe2ca65047033190042b8b8e394827f6fd3040b996899d0c054490a",
   "sizeBytes": 2806855,
-  "notes": "Added in-app updates, crash diagnostics, and web search persistence.",
-  "publishedAt": "2026-12-31T17:56:30Z"
+  "notes": "Fixed Google search persistence, clear search on close, crisp Canvas X/- icons, faster app launches without lingering green overlay, dismissible unlock greeting, and widget scroll/reorder smoothness.",
+  "publishedAt": "2026-12-31T18:28:38Z"
 }
