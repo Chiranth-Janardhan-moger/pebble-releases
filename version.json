@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/Chiranth-Janardhan-moger/pebble-releases/releases/download/v1.0.1/Pebble-release.apk",
-  "sha256": "",
-  "sizeBytes": 0,
-  "notes": "Baseline release manifest. Publish a signed v1.1.0+ APK with scripts/publish_release.ps1.",
-  "publishedAt": "2026-12-31T17:45:00Z"
+  "versionCode": 3,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/Chiranth-Janardhan-moger/pebble-releases/releases/download/v1.1.0/Pebble-release.apk",
+  "sha256": "8248a9bcada14261689ee5805536815338ba6502f818e15cc85bf2b840e49d91",
+  "sizeBytes": 2806855,
+  "notes": "Added in-app updates, crash diagnostics, and web search persistence.",
+  "publishedAt": "2026-12-31T17:56:30Z"
 }
