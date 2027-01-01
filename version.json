@@ -1,9 +1,9 @@
 {
-  "versionCode": 7,
-  "versionName": "1.1.4",
-  "apkUrl": "https://github.com/Chiranth-Janardhan-moger/pebble-releases/releases/download/v1.1.4/Pebble-release.apk",
-  "sha256": "282598ab1e63c37f1e34b345546264099c412088fe479144848ee54d518dc6aa",
-  "sizeBytes": 7611332,
-  "notes": "Switched telemetry, crash reporting, and feedback to Google Firebase (fixes ISP DNS blocks). Added boom-and-open launch animation, 90 Hz smoothness fixes, swipe-down notification shade, Settings update dot with non-nagging Later, Feedback & bugs page, instant update checks, OnePlus corner-hold and closing white-bar fixes, and security hardening.",
-  "publishedAt": "2027-01-01T11:43:51Z"
+  "versionCode": 8,
+  "versionName": "1.1.5",
+  "apkUrl": "https://github.com/Chiranth-Janardhan-moger/pebble-releases/releases/download/v1.1.5/Pebble-release.apk",
+  "sha256": "85dee22a57e087e914f2fc57399539dfe587c6c3e53c623c0fdddb145d5748f3",
+  "sizeBytes": 7627720,
+  "notes": "Replaced long-press launch flash/gap with a crisp 130 ms pop-up bounce and tight halo ring. Modularized Home, MainActivity, and Updater into clean focused files.",
+  "publishedAt": "2027-01-01T12:01:37Z"
 }
