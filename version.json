@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "1.1.3",
-  "apkUrl": "https://github.com/Chiranth-Janardhan-moger/pebble-releases/releases/download/v1.1.3/Pebble-release.apk",
-  "sha256": "8b24e5724b10e3afa4e3082306463d55dabb08776ec2e11212d37d617d1ef266",
-  "sizeBytes": 2806855,
-  "notes": "Smoother Google search launch, real performance telemetry (startup, launch speed, frame smoothness), smooth in-app updater progress bar, and cleaned up Advanced settings toggles.",
-  "publishedAt": "2026-12-31T18:49:14Z"
+  "versionCode": 7,
+  "versionName": "1.1.4",
+  "apkUrl": "https://github.com/Chiranth-Janardhan-moger/pebble-releases/releases/download/v1.1.4/Pebble-release.apk",
+  "sha256": "282598ab1e63c37f1e34b345546264099c412088fe479144848ee54d518dc6aa",
+  "sizeBytes": 7611332,
+  "notes": "Switched telemetry, crash reporting, and feedback to Google Firebase (fixes ISP DNS blocks). Added boom-and-open launch animation, 90 Hz smoothness fixes, swipe-down notification shade, Settings update dot with non-nagging Later, Feedback & bugs page, instant update checks, OnePlus corner-hold and closing white-bar fixes, and security hardening.",
+  "publishedAt": "2027-01-01T11:43:51Z"
 }
