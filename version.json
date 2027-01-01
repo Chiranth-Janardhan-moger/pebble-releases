@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "1.1.9",
-  "apkUrl": "https://github.com/Chiranth-Janardhan-moger/pebble-releases/releases/download/v1.1.9/Pebble-release.apk",
-  "sha256": "b7af29379888120a7c5b79605049ddc455fd1893070d627e2c25ed402609ae7d",
-  "sizeBytes": 7644104,
-  "notes": "- Restored Home background dots by switching back from RenderNode caching to direct drawPoints batch rendering (keeping idle backdrop throttling and zero-alloc ripple)\n- Removed the Home app name peek feature (tap-empty-space trigger and Show app names menu item)\n- Updated the this week unlock badge on Stats to show exact counts up to 999 (999+ at 1000+) with single-line auto-sizing",
-  "publishedAt": "2027-01-01T15:53:53Z"
+  "versionCode": 13,
+  "versionName": "1.1.10",
+  "apkUrl": "https://github.com/Chiranth-Janardhan-moger/pebble-releases/releases/download/v1.1.10/Pebble-release.apk",
+  "sha256": "0294f22d1e3b741d1ae547945633579c9115728920c117a4039fa65f3446a4ee",
+  "sizeBytes": 7726200,
+  "notes": "Stability, animation, and reliability fixes across Home, Search, Stats, Widgets, Settings, Updater, and Telemetry.",
+  "publishedAt": "2027-01-01T17:49:33Z"
 }
