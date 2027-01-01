@@ -1,9 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "1.1.5",
-  "apkUrl": "https://github.com/Chiranth-Janardhan-moger/pebble-releases/releases/download/v1.1.5/Pebble-release.apk",
-  "sha256": "85dee22a57e087e914f2fc57399539dfe587c6c3e53c623c0fdddb145d5748f3",
+  "versionCode": 9,
+  "versionName": "1.1.6",
+  "apkUrl": "https://github.com/Chiranth-Janardhan-moger/pebble-releases/releases/download/v1.1.6/Pebble-release.apk",
+  "sha256": "0353eb16f66fa9e4ddb6a7f37ef257ed666bc49452e2cc7e9c2289f85f2ed664",
   "sizeBytes": 7627720,
-  "notes": "Replaced long-press launch flash/gap with a crisp 130 ms pop-up bounce and tight halo ring. Modularized Home, MainActivity, and Updater into clean focused files.",
-  "publishedAt": "2027-01-01T12:01:37Z"
+  "notes": "- Polished long-press hold, pop-up launch, and return-to-Home settle animations across all modes (Pebble, Driven, Serene, Fierce, Essential, and Search)\n- Added a subtle full-perimeter contour guide track, optical lift during hold, and gentler scaling for Essential tiles\n- Replaced the circular launch ring with a localized shape-, rotation-, and scale-matched halo timed to peak pop\n- Improved corner thumb-roll tolerance, rapid re-press rewind, failed-open spring decay, and dark-mode Charcoal trace contrast",
+  "publishedAt": "2027-01-01T12:59:57Z"
 }
