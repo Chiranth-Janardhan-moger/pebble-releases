@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "1.1.6",
-  "apkUrl": "https://github.com/Chiranth-Janardhan-moger/pebble-releases/releases/download/v1.1.6/Pebble-release.apk",
-  "sha256": "0353eb16f66fa9e4ddb6a7f37ef257ed666bc49452e2cc7e9c2289f85f2ed664",
-  "sizeBytes": 7627720,
-  "notes": "- Polished long-press hold, pop-up launch, and return-to-Home settle animations across all modes (Pebble, Driven, Serene, Fierce, Essential, and Search)\n- Added a subtle full-perimeter contour guide track, optical lift during hold, and gentler scaling for Essential tiles\n- Replaced the circular launch ring with a localized shape-, rotation-, and scale-matched halo timed to peak pop\n- Improved corner thumb-roll tolerance, rapid re-press rewind, failed-open spring decay, and dark-mode Charcoal trace contrast",
-  "publishedAt": "2027-01-01T12:59:57Z"
+  "versionCode": 10,
+  "versionName": "1.1.7",
+  "apkUrl": "https://github.com/Chiranth-Janardhan-moger/pebble-releases/releases/download/v1.1.7/Pebble-release.apk",
+  "sha256": "f33d1d31abcaa64584dc9bc682fd84aff5f44f35301d5e1885ef33cef27aecd8",
+  "sizeBytes": 7644104,
+  "notes": "- Rebuilt hold/charging animation: faster start (35 ms vs 120 ms), press squash dip (0.93x -> 1.28x swell), stronger -10 dp lift, magnetic icon scaling (+22%), accelerating glowing contour stroke with leading comet dot, inner tile sheen, stronger dot-field ripple, and neighbor recession\n- Added full-screen tile morph launch: charged tile swells smoothly from its exact shape, rotation, and position into a full-screen paper sheet (no lingering green screen), pushes neighbors radially away, and expands a centered accent shockwave ring and icon before crossfading into the app\n- Fixed onPause() canceling the launch overlay mid-frame so the transition stays intact through Android's app crossfade\n- Fixed dark-mode Charcoal backdrop dots using accentText so the hold ripple stays visible on dark backgrounds",
+  "publishedAt": "2027-01-01T14:11:51Z"
 }
