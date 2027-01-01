@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "1.1.8",
-  "apkUrl": "https://github.com/Chiranth-Janardhan-moger/pebble-releases/releases/download/v1.1.8/Pebble-release.apk",
-  "sha256": "925b149e2ff04f6652824238ffec2d1e3c6053f15a9d06fda35338ea1af4ec2e",
-  "sizeBytes": 7644096,
-  "notes": "- Kept Home, Search, and Settings mounted across Stats swipe-up and swipe-down so nothing refreshes or jumps on return\n- Added temporary app name peek on Home: tap empty space or select Show app names in the long-press menu to reveal pinned labels for 2.2 seconds\n- Added Enter-to-open for single search matches (still honoring Fierce mode) and a Top 3 most-opened apps today card below this week on Stats\n- Cached the static dot grid in a hardware RenderNode, eliminated per-dot ripple allocations, and throttled idle backdrop redraws (0 fps static, 1 fps dial, 30 fps ambient; native 90/120 Hz during active gestures)\n- Trimmed thread trail draws (9 to 5) and wave segments (96 to 48), cached pinned lists and TileShape, tightened Search transitions, and raised Widgets horizontal swipe-back ratio (1.25 to 1.75) to prevent accidental exits",
-  "publishedAt": "2027-01-01T15:22:42Z"
+  "versionCode": 12,
+  "versionName": "1.1.9",
+  "apkUrl": "https://github.com/Chiranth-Janardhan-moger/pebble-releases/releases/download/v1.1.9/Pebble-release.apk",
+  "sha256": "b7af29379888120a7c5b79605049ddc455fd1893070d627e2c25ed402609ae7d",
+  "sizeBytes": 7644104,
+  "notes": "- Restored Home background dots by switching back from RenderNode caching to direct drawPoints batch rendering (keeping idle backdrop throttling and zero-alloc ripple)\n- Removed the Home app name peek feature (tap-empty-space trigger and Show app names menu item)\n- Updated the this week unlock badge on Stats to show exact counts up to 999 (999+ at 1000+) with single-line auto-sizing",
+  "publishedAt": "2027-01-01T15:53:53Z"
 }
