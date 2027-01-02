@@ -1,9 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "1.1.12",
-  "apkUrl": "https://github.com/Chiranth-Janardhan-moger/pebble-releases/releases/download/v1.1.12/Pebble-release.apk",
-  "sha256": "cd78b71d1f14df5369ddba9fbbdae88312ff445d87e14403f6c4d26b2a6fd04a",
-  "sizeBytes": 7775352,
-  "notes": "Unlock text now appears before Home via an instant opaque curtain (plus OEM keyguard fallbacks), fixed Why chips on sleep-hour quick unlocks, moved App updates and Beta insights to in-window bottom sheets (fixes vertical jump and adds nested scroll + download dismiss protection), unregistered Pocket focus sensors on pause/stop, switched Tactile shadows to static ALPHA_8 bitmaps, added Preview unlock in Beta features, and tightened automated tests (30+ JVM, 8 UI).",
-  "publishedAt": "2027-01-02T05:57:30Z"
+  "versionCode": 16,
+  "versionName": "1.1.13",
+  "apkUrl": "https://github.com/Chiranth-Janardhan-moger/pebble-releases/releases/download/v1.1.13/Pebble-release.apk",
+  "sha256": "f87d5813490d5903091cda87cdc0e49b608cf2acfe397e29c1939f7ff6cc63d6",
+  "sizeBytes": 7722132,
+  "notes": "Kept transparent status and navigation bars visible across Home, Settings, Stats, and sheets (fixes upward jump on tap when bars hide/collapse insets); migrated all remaining bottom sheets (Sheet, RhythmSheet, WeekSheet, Quick add to-do) into the Activity window via LocalSheetStack; improved accent contrast across all 7 palettes in light and dark modes; added 3 off-by-default Beta toggles: Swipe parallax & inertia, Animated To-do & quick-add (with QuickMenu shortcut), and Drag-to-reorder pins. Verified with 31 unit tests, 9 UI tests, lintDebug, and lintVitalRelease.",
+  "publishedAt": "2027-01-02T07:39:56Z"
 }
