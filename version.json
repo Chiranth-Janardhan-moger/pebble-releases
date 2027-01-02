@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "1.1.11",
-  "apkUrl": "https://github.com/Chiranth-Janardhan-moger/pebble-releases/releases/download/v1.1.11/Pebble-release.apk",
-  "sha256": "29671f470ebf24368cfbc22658c6f672a33d3904f5dcc17b383dac6445ae296d",
-  "sizeBytes": 7758968,
-  "notes": "Smooth cached Tactile shadows on Home and Stats, fixed App updates sheet vertical jump, replaced The rite with a persistent To-do widget (with unlock reminders and Mark done), removed A thought and Voices widgets, fixed top-apps overcounting, added 8 off-by-default Beta toggles in Settings, and lowered minSdk to 31 (Android 12).",
-  "publishedAt": "2027-01-02T05:08:31Z"
+  "versionCode": 15,
+  "versionName": "1.1.12",
+  "apkUrl": "https://github.com/Chiranth-Janardhan-moger/pebble-releases/releases/download/v1.1.12/Pebble-release.apk",
+  "sha256": "cd78b71d1f14df5369ddba9fbbdae88312ff445d87e14403f6c4d26b2a6fd04a",
+  "sizeBytes": 7775352,
+  "notes": "Unlock text now appears before Home via an instant opaque curtain (plus OEM keyguard fallbacks), fixed Why chips on sleep-hour quick unlocks, moved App updates and Beta insights to in-window bottom sheets (fixes vertical jump and adds nested scroll + download dismiss protection), unregistered Pocket focus sensors on pause/stop, switched Tactile shadows to static ALPHA_8 bitmaps, added Preview unlock in Beta features, and tightened automated tests (30+ JVM, 8 UI).",
+  "publishedAt": "2027-01-02T05:57:30Z"
 }
