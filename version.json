@@ -1,9 +1,9 @@
 {
-  "versionCode": 13,
-  "versionName": "1.1.10",
-  "apkUrl": "https://github.com/Chiranth-Janardhan-moger/pebble-releases/releases/download/v1.1.10/Pebble-release.apk",
-  "sha256": "0294f22d1e3b741d1ae547945633579c9115728920c117a4039fa65f3446a4ee",
-  "sizeBytes": 7726200,
-  "notes": "Stability, animation, and reliability fixes across Home, Search, Stats, Widgets, Settings, Updater, and Telemetry.",
-  "publishedAt": "2027-01-01T17:49:33Z"
+  "versionCode": 14,
+  "versionName": "1.1.11",
+  "apkUrl": "https://github.com/Chiranth-Janardhan-moger/pebble-releases/releases/download/v1.1.11/Pebble-release.apk",
+  "sha256": "29671f470ebf24368cfbc22658c6f672a33d3904f5dcc17b383dac6445ae296d",
+  "sizeBytes": 7758968,
+  "notes": "Smooth cached Tactile shadows on Home and Stats, fixed App updates sheet vertical jump, replaced The rite with a persistent To-do widget (with unlock reminders and Mark done), removed A thought and Voices widgets, fixed top-apps overcounting, added 8 off-by-default Beta toggles in Settings, and lowered minSdk to 31 (Android 12).",
+  "publishedAt": "2027-01-02T05:08:31Z"
 }
